@@ -1,0 +1,2 @@
+# gmailotpdotnetandangular
+this is a full stack application
